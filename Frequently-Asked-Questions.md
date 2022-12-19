@@ -18,4 +18,5 @@ Short answer: probably not. Longer answer: Clarity doesn't modify any game files
 Almost everything Clarity does is client side, so only you will see it. However, there are 2 specific instances where they _can_ see Clarity in action:
 * Crafting a 3 star item
 * Catching a King sized fish
+
 Doing either of these things will broadcast a message that all nearby players can see, and it will be translated into English instead of Japanese. This may raise some eyebrows, so it's recommended to craft and fish in secluded places, such as your home, a My Town, or a not heavily populated server/area.
