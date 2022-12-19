@@ -1,12 +1,12 @@
 ## What exactly does Clarity translate?
 Clarity will translate almost all in game text (user interface and dialogue), but there are some exceptions to what it cannot.
-*Story So Far text
-*Written text in received mail
-*Quest descriptions/rewards when viewed outside of the Quest List in Records
-*Text that is considered an image (i.e. a boss's name at the top of the screen before a boss battle begins)
-*Master Quests (v1) and Ghost Writer Requests (v5)
-*Spoken dialogue by bosses/guest party members in specific scenarios
-*Chat spoken by other players
+* Story So Far text
+* Written text in received mail
+* Quest descriptions/rewards when viewed outside of the Quest List in Records
+* Text that is considered an image (i.e. a boss's name at the top of the screen before a boss battle begins)
+* Master Quests (v1) and Ghost Writer Requests (v5)
+* Spoken dialogue by bosses/guest party members in specific scenarios
+* Chat spoken by other players
 
 ## What are the differences between Clarity and Ahkmon?
 Ahkmon is essentially the precursor to Clarity, using a variety of external overlays to display text. Clarity was meant to be a complete replacement to Ahkmon once all of its features were ported over. However, some people still prefer to use Ahkmon for their own reasons, and Ahkmon has a few useful features left that Clarity has yet to implement. Ahkmon can display overlays of Story So Far text, mail text, and untranslated Quest description text. Aside from this, Clarity is more than adequate enough to use on its own if the few features ahkmon has isn't enough of a reason to still use it.
