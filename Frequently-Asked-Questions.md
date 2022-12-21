@@ -1,5 +1,5 @@
 ## What exactly does Clarity translate?
-Clarity will translate almost all in game text (user interface and dialogue), but there are some exceptions to what it cannot.
+Clarity will translate almost all in game text (user interface and dialogue), but there are some exceptions to what it cannot. Below is a list of things that Clarity currently is unable to translate:
 * Story So Far text
 * Written text in received mail
 * Quest descriptions/rewards when viewed outside of the Quest List in Records
