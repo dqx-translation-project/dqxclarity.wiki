@@ -6,7 +6,7 @@
 
 - Place `dqxclarity` somewhere **not** in `C:\Program Files*`
 - When you download and extract `dqxclarity`, your antivirus may trigger and flag the program as a virus. This is a false positive and can be ignored, but you may need to make an exception in your antivirus to mark the executable as OK. I recommend making an exception to the entire Clarity folder.
-- If you are running DQX as an Administrator, you need to run `dqxclarity.exe` as an Administrator as well. 
+- If you are running DQX as an Administrator, you need to run `dqxclarity.exe` as an Administrator as well. Running DQX as Administrator isn't necessary anyway, so I don't recommend doing it.
 - Windows 10/11. This does not work on Windows 7. If you're still using Windows 7, [GO UPGRADE!](https://support.microsoft.com/en-us/windows/windows-7-support-ended-on-january-14-2020-b75d4580-2cc7-895a-2c9c-1466d9a53962#:~:text=Microsoft%20made%20a%20commitment%20to,released%20on%20October%2022%2C%202009.)
 - A semi-decent PC. If you try running this on your grandma's Dell from 2004 you won't be able to use all of Clarity's features without problems.
 
@@ -39,9 +39,9 @@ This is strictly running `dqxclarity` from the command line. No setup support wi
 
 > I'm running `dqxclarity` and it's instantly closing
 
-- Make sure you followed EVERYTHING in the "Requirements" section at the top of this page
-- Check the `console.log` file for errors. This can be found in the `dqxclarity` folder
-- If the message in the `console.log` file is not obvious, stop by the [Discord](https://discord.gg/dragonquestx) and ask for help in the #clarity-questions channel. Be sure to attach the `console.log` file with your request for quicker assistance
+- Make sure you followed EVERYTHING in the "Requirements" section at the top of this page. Even if Clarity isn't being flagged as a false positive, it may still need to have an exception made in your antivirus to be able to work properly.
+- Check the `console.log` file for errors. This can be found in the `dqxclarity` folder. Any errors will generally be at the bottom of the file with the most recent logging.
+- If the message in the `console.log` file is not obvious, stop by the [Discord](https://discord.gg/dragonquestx) and ask for help in the #clarity-questions channel. Be sure to attach the `console.log` file with your request for quicker assistance.
 
 > I'm getting the error INVALID_CALL_1
 
