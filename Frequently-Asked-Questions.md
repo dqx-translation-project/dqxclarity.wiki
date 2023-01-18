@@ -4,7 +4,7 @@ Clarity will translate almost all in game text (user interface and dialogue). A 
 * Written text in received mail
 * Quest descriptions/rewards when viewed outside of the Quest List in Records
 * Text that is considered an image (i.e. a boss's name at the top of the screen before a boss battle begins)
-* Master Quests (v1), Mysterious Tower riddles (v2), and Ghost Writer Requests (v5)
+* Master Quests (v1), Mysterious Tower riddle answers (v2), and Ghost Writer Requests (v5)
 * Spoken dialogue by bosses/guest party members in specific scenarios
 * Chat spoken by other players
 
