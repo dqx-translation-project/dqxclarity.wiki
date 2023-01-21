@@ -20,6 +20,7 @@
 1. Open DQX and make sure your game is on the Announcements screen (the first notice you see when you launch the game)
 1. Run `dqxclarity.exe`
 1. The DQXClarity GUI will open. Refer to the [Options](https://github.com/dqx-translation-project/dqxclarity/wiki/Options) section for a description of each feature. If there is an update available, clarity will automatically update. Once you're satisfied, click "Launch Clarity"
+1. If you haven't installed Python yet via the GUI, it will do so now. Follow the prompts to install Python and make sure to check "Add to PATH" and "Install for All Users" under Custom Install Options.
 1. If DQX is open, the game will begin translating. Please wait for the "DONE! Minimize this window and enjoy your adventure!" message in Clarity's Powershell window before doing anything else
 1. Minimize (do not close) the Powershell window and play
 1. Any new sessions will require you to simply run `dqxclarity.exe` again
