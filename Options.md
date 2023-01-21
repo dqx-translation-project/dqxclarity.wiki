@@ -32,7 +32,7 @@ Click this button to set up the translation service you will use when using API 
 
 ## Install Python
 
-Like the message at the bottom of the GUI says, you will need to click this button to install python if this is your first time using Clarity.
+Like the message at the bottom of the GUI says, you will need to click this button to install Python if this is your first time using Clarity. If Python isn't installed when Clarity is launched, it will prompt you to install it before continuing.
 
 ## Log game text to file
 
