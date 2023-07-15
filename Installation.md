@@ -2,16 +2,16 @@
   <img src="./imgs/dqx_banner.png">
 </p>
 
-## Requirements
+## :open_file_folder: Requirements
 
 - **If you would like to see server-side text translated, you must register for either a DeepL or Google Translate account. Both of these services require signing up for a valid credit card in order to interact with their services. Both services are free (up to 500,000 translated characters) and your character quota resets each month.**
 - A modern version of Windows. `dqxclarity` does not work on Windows 7. If you're still using Windows 7, [GO UPGRADE!](https://support.microsoft.com/en-us/windows/windows-7-support-ended-on-january-14-2020-b75d4580-2cc7-895a-2c9c-1466d9a53962#:~:text=Microsoft%20made%20a%20commitment%20to,released%20on%20October%2022%2C%202009.)
 
-## Easy Installation
+## :cd: Easy Installation
 
 **This installation is in two parts! For the full translation experience, ensure you follow both parts!**
 
-### Modded DAT and IDX file
+### :page_with_curl: Modded DAT and IDX file
 
 - Download the `data00000000.win32.dat0` and `data00000000.win32.idx` file from the [releases](https://github.com/dqx-translation-project/dqxclarity/releases/latest) section
 - Navigate to the directory where you installed DQX
@@ -20,7 +20,7 @@
 - Back up your existing `data00000000.win32.dat0` and `data00000000.win32.idx` files (rename them both with a .bak extension or something)
 - Move the downloaded `data00000000.win32.dat0` and `data00000000.win32.idx` files into this directory
 
-### `dqxclarity`
+### :eyeglasses: `dqxclarity`
 
 - Navigate to the `dqxclarity` [releases](https://github.com/dqx-translation-project/dqxclarity/releases/latest) and expand "Assets"
 - Download `dqxclarity.zip`
@@ -35,7 +35,7 @@
   - If you do not have `Python 3.11.3 32-bit` installed, `dqxclarity` will ask you if you want to install it. Click "yes" and it will install and set itself up
 - Leave the Powershell window that launches open (minimize it) and play!
 
-## Advanced Installation
+## :heavy_exclamation_mark: Advanced Installation
 
 This is strictly running `dqxclarity` from the command line. No setup support will be provided. Don't use this unless you're interested in development or just prefer a command line solution.
 
@@ -46,12 +46,12 @@ This is strictly running `dqxclarity` from the command line. No setup support wi
 - (Optional) View available arguments: `python main.py --help`
 - Run `dqxclarity`: `python main.py <args>`
 
-## Uninstallation
+## :x: Uninstallation
 
 - Simply delete the `dqxclarity` folder from your computer. All installed components are contained in this folder
 - Uninstall `Python 3.11.3 32-bit` from your Control Panel
 
-## Installation troubleshooting
+## :pencil2: Installation troubleshooting
 
 > _ISSUE: My antivirus says dqxclarity is a virus_
 
