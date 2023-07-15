@@ -1,65 +1,75 @@
 <p align="center">
-  <img src="https://github.com/dqx-translation-project/dqxclarity/blob/main/app/imgs/dqx_banner.png">
+  <img src="./imgs/dqx_banner.png">
 </p>
 
 ## Requirements
 
-- Place `dqxclarity` somewhere **not** in `C:\Program Files*`
-- When you download and extract `dqxclarity`, your antivirus may trigger and flag the program as a virus. This is a false positive and can be ignored, but you may need to make an exception in your antivirus to mark the executable as OK. I recommend making an exception to the entire Clarity folder.
-- If you are running DQX as an Administrator, you need to run `dqxclarity.exe` as an Administrator as well. Running DQX as Administrator isn't necessary anyway, so I don't recommend doing it.
-- Windows 10/11. This does not work on Windows 7. If you're still using Windows 7, [GO UPGRADE!](https://support.microsoft.com/en-us/windows/windows-7-support-ended-on-january-14-2020-b75d4580-2cc7-895a-2c9c-1466d9a53962#:~:text=Microsoft%20made%20a%20commitment%20to,released%20on%20October%2022%2C%202009.)
-- A semi-decent PC. If you try running this on your grandma's Dell from 2004 you won't be able to use all of Clarity's features without problems.
-
-## Downloading
-
-1. Get the latest version from the [releases](https://github.com/dqx-translation-project/dqxclarity/releases/latest) section. Make sure to only download `dqxclarity.zip`. The "Source Code" folders are not necessary and will not work.
-1. Extract the zip to anywhere that's not in the Program Files folder.
+- **If you would like to see server-side text translated, you must register for either a DeepL or Google Translate account. Both of these services require signing up for a valid credit card in order to interact with their services. Both services are free (up to 500,000 translated characters) and your character quota resets each month.**
+- A modern version of Windows. `dqxclarity` does not work on Windows 7. If you're still using Windows 7, [GO UPGRADE!](https://support.microsoft.com/en-us/windows/windows-7-support-ended-on-january-14-2020-b75d4580-2cc7-895a-2c9c-1466d9a53962#:~:text=Microsoft%20made%20a%20commitment%20to,released%20on%20October%2022%2C%202009.)
 
 ## Easy Installation
 
-1. Open DQX and make sure your game is on the Announcements screen (the first notice you see when you launch the game)
-1. Run `dqxclarity.exe`
-1. The DQXClarity GUI will open. Refer to the [Options](https://github.com/dqx-translation-project/dqxclarity/wiki/Options) section for a description of each feature. If there is an update available, clarity will automatically update. Once you're satisfied, click "Launch Clarity"
-1. If you haven't installed Python yet via the GUI, it will do so now. Follow the prompts to install Python and make sure to check "Add to PATH" and "Install for All Users" under Custom Install Options.
-1. If DQX is open, the game will begin translating. Please wait for the "DONE! Minimize this window and enjoy your adventure!" message in Clarity's Powershell window before doing anything else
-1. Minimize (do not close) the Powershell window and play
-1. Any new sessions will require you to simply run `dqxclarity.exe` again
+**This installation is in two parts! For the full translation experience, ensure you follow both parts!**
+
+### Modded DAT and IDX file
+
+- Download the `data00000000.win32.dat0` and `data00000000.win32.idx` file from the [releases](https://github.com/dqx-translation-project/dqxclarity/releases/latest) section
+- Navigate to the directory where you installed DQX
+  - By default, this is in `C:\Program Files (x86)\SquareEnix\DRAGON QUEST X`
+- Inside of this folder, browse to `Game\Content\Data`
+- Back up your existing `data00000000.win32.dat0` and `data00000000.win32.idx` files (rename them both with a .bak extension or something)
+- Move the downloaded `data00000000.win32.dat0` and `data00000000.win32.idx` files into this directory
+
+### `dqxclarity`
+
+- Navigate to the `dqxclarity` [releases](https://github.com/dqx-translation-project/dqxclarity/releases/latest) and expand "Assets"
+- Download `dqxclarity.zip`
+- Unzip `dqxclarity.zip` somewhere **not** in `C:\Program Files`
+  - i.e: Do not put `dqxclarity` in the same place as the game itself
+- Inside of the `dqxclarity` folder, double-click `dqxclarity.exe`
+- Select the options you would like to enable
+- If you set up an API service (DeepL / Google Translate), click "API Service Settings", enable the appropriate service and enter the key you were given
+- Save settings
+- Launch DQX and get to the main "Announcements" screen
+- Click "Launch DQXclarity"
+  - If you do not have `Python 3.11.3 32-bit` installed, `dqxclarity` will ask you if you want to install it. Click "yes" and it will install and set itself up
+- Leave the Powershell window that launches open (minimize it) and play!
 
 ## Advanced Installation
 
 This is strictly running `dqxclarity` from the command line. No setup support will be provided. Don't use this unless you're interested in development or just prefer a command line solution.
 
-1. Install [Python 3.9.7 32-bit](https://www.python.org/ftp/python/3.9.7/python-3.9.7.exe)
-1. Inside of the `dqxclarity` folder, create a virtual environment: `python -m venv venv`
-1. Activate your virtual environment: `& .\venv\Scripts\activate`
-1. Install all dependencies: `pip install -r requirements.txt`
-1. (Optional) View available arguments: `python main.py --help`
-1. Run `dqxclarity`: `python main.py <args>`
+- Install [Python 3.11.3 32-bit](https://www.python.org/ftp/python/3.11.3/python-3.11.3.exe)
+- Inside of the `dqxclarity` folder, create a virtual environment: `python -m venv venv`
+- Activate your virtual environment: `& .\venv\Scripts\activate`
+- Install all dependencies: `pip install -r requirements.txt`
+- (Optional) View available arguments: `python main.py --help`
+- Run `dqxclarity`: `python main.py <args>`
 
-## Troubleshooting
+## Uninstallation
 
-> I'm running `dqxclarity` and it's instantly closing
+- Simply delete the `dqxclarity` folder from your computer. All installed components are contained in this folder
+- Uninstall `Python 3.11.3 32-bit` from your Control Panel
 
-- Make sure you followed EVERYTHING in the "Requirements" section at the top of this page. Even if Clarity isn't being flagged as a false positive, it may still need to have an exception made in your antivirus to be able to work properly.
-- Check the `console.log` file for errors. This can be found in the `dqxclarity` folder. Any errors will generally be at the bottom of the file with the most recent logging.
-- If the message in the `console.log` file is not obvious, stop by the [Discord](https://discord.gg/dragonquestx) and ask for help in the #clarity-questions channel. Be sure to attach the `console.log` file with your request for quicker assistance.
+## Installation troubleshooting
 
-> I'm getting the error INVALID_CALL_1
+> _ISSUE: My antivirus says dqxclarity is a virus_
 
-- In the Powershell console, make sure you haven't clicked inside of the window. If you see "Select:" in the title bar of the window, the script is paused and is unable to do what it needs. This may also be a result of your computer being too slow, since Clarity does its hooking during loading screens, and if the load screens are too slow, it will hook too fast for the game. If this is a constant occurrence, you might have to turn off API Dialogue Insertion to use Clarity.
+When you download and extract `dqxclarity`, your antivirus may trigger and flag the program as a virus. This is a false positive and can be ignored, but you may need to make an exception in your antivirus to mark the executable as OK. I recommend making an exception to the entire Clarity folder.
 
-> I'm using the API Dialogue Insertion feature and `dqxclarity` pauses every time I talk to someone
+> _ISSUE: I extracted the zip and the dqxclarity.exe program disappeared (or isn't there)_
 
-- When you talk to an NPC that needs to be translated, the game pauses for a brief period of time as it must reach out to perform the translation, get the translation back, write it to the game and finally release it back to you. Once the text has been translated once, it reads the text from a local database and the pausing should stop. This is a necessary evil.
+Your antivirus is removing `dqxclarity` from your computer. I'd suggest [adding an exclusion](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26) to your entire `dqxclarity` folder in this case. If you use something other than Windows Security, you will need to Google how to add an exclusion/exception using that software.
 
-> I'm getting the error EXCEPTION_ACCESS_VIOLATION
+> _ISSUE: When I launch `dqxclarity`, a window opens and immediately closes_
 
-- It happens (though it should be extremely infrequent). This is generally seen when you first trigger a dialog window after launching `dqxclarity` with the API Dialogue Insertion feature enabled. DQX must initialize Python inside of the game and sometimes the initialization fails and causes this error. Restart the game and you should be OK.
+There are so many reasons why this could occur, but first, take a look inside of your `dqxclarity` folder and look for a file called `console.log`. The error message should be listed in here. If you aren't sure what to do, please stop by the [Discord](https://discord.gg/dragonquestx), post your issue in the #clarity-questions channel (with the accompanying `console.log` file attached) and we'll be happy to take a look. 
 
-> My login screen isn't translated
+> _ISSUE: When I launch `dqxclarity`, the game dialog is translated, but all of the menus are still in Japanese_
 
-- The version 6 patch changed the way this screen functions. It's now cached upon loading, so if you're on this screen when you run `dqxclarity`, you will need to navigate away from the screen and come back to it. Or, just run `dqxclarity` on the announcement screen when you first launch the game.
+Make sure you follow the installation in its entirety. The install requires both the installation of `dqxclarity` (the utility) as well as downloading the accompanying DAT/IDX file attached to the `dqxclarity` releases and placing them in your game folder.
 
-> I extracted the zip and the dqxclarity.exe disappeared (or isn't there)
+If you've already placed the game files in your game folder and you're still seeing the menus in Japanese:
 
-- Your antivirus is removing `dqxclarity` from your computer. I'd suggest [adding an exclusion](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26) to your entire `dqxclarity` folder in this case. If you use something other than Windows Security, you will need to Google how to add an exclusion/exception using that software.
+- Triple check you placed them in the correct location and did not alter their names
+- Every time the game patches, it overwrites the modded DAT/IDX file. You will need to copy them back over again

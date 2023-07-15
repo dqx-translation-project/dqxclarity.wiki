@@ -11,15 +11,15 @@ This will cover all the steps required to get set up with Google's Cloud Transla
 - If you aren't logged in to a Google account, you will be prompted to log in
 - In the top menu, click "Select a project"
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/select_project.png">
+     <img src="./imgs/google_translate_api/select_project.png" width="450">
 
 - Click "NEW PROJECT"
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/new_project.png">
+     <img src="./imgs/google_translate_api/new_project.png" width="450">
 
 - Give the project a name recognizable to you: "DQX Translation" or something
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/name_your_project.png" >
+     <img src="./imgs/google_translate_api/name_your_project.png" width="450">
 
 - This will take you back to the main dashboard
 
@@ -27,31 +27,31 @@ This will cover all the steps required to get set up with Google's Cloud Transla
 
 - Type "translate" at the top and select "Cloud Translation API"
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/search_translate.png" >
+     <img src="./imgs/google_translate_api/search_translate.png" width="450">
 
 - Click "Enable" to enable the Cloud Translation API for your project
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/cloud_translation_api_image.png" >
+     <img src="./imgs/google_translate_api/cloud_translation_api_image.png" width="450">
 
 - You will be prompted to link a billing account to your newly created project. This links a credit card (or other form of payment) to the project because you're using a billable service. For this use case, we need to set up a billing account, but will also be setting up some alerts on the account to let us know when we are about to spend money. Click "ENABLE BILLING".
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/billing_required.png" >
+     <img src="./imgs/google_translate_api/billing_required.png" width="450">
 
 - Click "MANAGE BILLING ACCOUNTS"
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/manage_billing_accounts.png" >
+     <img src="./imgs/google_translate_api/manage_billing_accounts.png" width="450">
 
 - Click "CREATE ACCOUNT"
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/create_billing_account.png" >
+     <img src="./imgs/google_translate_api/create_billing_account.png" width="450">
 
 - Name your billing account something meaningful to you (like: "my credit card" or something) and select your country, then click "CONTINUE"
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/create_new_billing_account.png" >
+     <img src="./imgs/google_translate_api/create_new_billing_account.png" width="450">
 
 - If you're using an existing Google account with existing payment methods linked to it, you will be prompted to use an existing payment method. If not, you will need to create one here
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/payment_methods.png" >
+     <img src="./imgs/google_translate_api/payment_methods.png" width="450">
 
 - Once you have filled this out, click "SUBMIT AND ENABLE BILLING"
 - This will take you to the billing screen (if not, click the hamburger menu > Billing)
@@ -61,48 +61,48 @@ This will cover all the steps required to get set up with Google's Cloud Transla
 - You are probably concerned with actually being billed by using this. You can set up billing alerts to let you know when things happen within your billing account (like when you're going to be charged)
 - From the billing screen, click on "Budgets & alerts"
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/budgets_and_alerts.png" >
+     <img src="./imgs/google_translate_api/budgets_and_alerts.png" width="450">
 
 - Click "CREATE BUDGET"
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/create_budget.png" >
+     <img src="./imgs/google_translate_api/create_budget.png" width="450">
 
 - Give your budget alert a name ("DQX Translation Costs" or something)
 - For services, I would leave everything selected as I want to know if I am being billed for anything
 - Leave discounts and promotions checked
 - Click "NEXT"
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/alert_scope.png" >
+     <img src="./imgs/google_translate_api/alert_scope.png" width="450">
 
 - For amount, put a penny (or whatever the absolute lowest amount is in your currency) and click "NEXT"
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/alert_amount.png" >
+     <img src="./imgs/google_translate_api/alert_amount.png" width="450">
 
 - For thresholds, I want to know when I am about to be charged as well as knowing _if_ I will be charged. Set your thresholds to something like this:
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/alert_actions.png" >
+     <img src="./imgs/google_translate_api/alert_actions.png" width="450">
 
 - Keep "Email alerts to billing admins and users" checked and click "FINISH"
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/alert_notifications.png" >
+     <img src="./imgs/google_translate_api/alert_notifications.png" width="450">
 
 ## Enabling the Translation API
 
 - Now, we need to go enable the Cloud Translate API service onto the project we made. Type "translate" at the top and click "Cloud Translation API"
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/search_translate.png" >
+     <img src="./imgs/google_translate_api/search_translate.png" width="450">
 
 - Click "ENABLE"
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/cloud_translation_api_image.png" >
+     <img src="./imgs/google_translate_api/cloud_translation_api_image.png" width="450">
 
 - Click "ENABLE BILLING"
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/billing_required.png" >
+     <img src="./imgs/google_translate_api/billing_required.png" width="450">
 
 - Select the billing account you set up
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/select_your_billing_account.png" >
+     <img src="./imgs/google_translate_api/select_your_billing_account.png" width="450">
 
 - Click "SET ACCOUNT"
 
@@ -110,18 +110,18 @@ This will cover all the steps required to get set up with Google's Cloud Transla
 
 - Finally, we now need to create an API credential to authenticate against this API. Click the hamburger menu in the top left > APIs and Services > Credentials
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/create_credential.png" >
+     <img src="./imgs/google_translate_api/create_credential.png" width="450">
 
 - Click "CREATE CREDENTIALS" at the top and click "API Key"
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/create_api_key.png" >
+     <img src="./imgs/google_translate_api/create_api_key.png" width="450">
 
 - Copy this API key and put it somewhere safe. This API key is essentially your password. Click "Restrict Key" in the bottom right. As this key has power to your account, we want to make sure if it does get exposed, little harm can be done
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/api_key_created.png" >
+     <img src="./imgs/google_translate_api/api_key_created.png" width="450">
 
 - Name the key something meaningful to you. In the bottom left, click "RESTRICT KEY" and type "translation" in the filter. Click "Cloud Translation API". Click "SAVE"
 
-<img src="https://github.com/dqx-translation-project/dqxclarity/blob/dev/wiki/google_translate_api/credential_restrictions.png" >
+     <img src="./imgs/google_translate_api/credential_restrictions.png" width="450">
 
 - You are all set. With the API key you previously copied, enter that into `dqxclarity` under the Google API section and you are good to go
