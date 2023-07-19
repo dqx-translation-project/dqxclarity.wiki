@@ -12,11 +12,11 @@ DQX is a game strictly in Japanese with no plans to bring the game outside of Ja
 
 ## How do I install it?
 
-See [installation](Installation.md).
+See [installation](https://github.com/dqx-translation-project/dqxclarity/wiki/Installation).
 
 ## I'm having a problem with the installation
 
-See [installation troubleshooting](Installation.md#installation-troubleshooting).
+See [installation troubleshooting](https://github.com/dqx-translation-project/dqxclarity/wiki/Installation#pencil2-installation-troubleshooting).
 
 ## Support
 
