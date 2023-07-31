@@ -8,7 +8,7 @@ Almost everything Clarity does is client side, so only you will see it. However,
 * Crafting a 3 star item
 * Catching a King sized fish
 
-Doing either of these things will broadcast a message that all nearby players can see, and it will be translated into English instead of Japanese. This may raise some eyebrows, so it's recommended to craft and fish in secluded places, such as your home, a My Town, or a not heavily populated server/area.
+Doing either of these things will broadcast a message that all nearby players can see, and it will be translated into English instead of Japanese. English itself isn't prohibited, but this message is automated, so seeing it in English instead of Japanese may raise some eyebrows. It's recommended to craft and fish in secluded places, such as your home, a My Town, or a less populated server/area.
 
 ## Every time I talk to an NPC, my game freezes for a few seconds.
 
