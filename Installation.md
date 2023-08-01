@@ -13,12 +13,12 @@
 
 ### :page_with_curl: Modded DAT and IDX file
 
-- Download the `data00000000.win32.dat0` and `data00000000.win32.idx` file from the [releases](https://github.com/dqx-translation-project/dqxclarity/releases/latest) section
+- Download the `data00000000.win32.dat1` and `data00000000.win32.idx` file from the [releases](https://github.com/dqx-translation-project/dqxclarity/releases/latest) section
 - Navigate to the directory where you installed DQX
   - By default, this is in `C:\Program Files (x86)\SquareEnix\DRAGON QUEST X`
 - Inside of this folder, browse to `Game\Content\Data`
-- Back up your existing `data00000000.win32.dat0` and `data00000000.win32.idx` files (rename them both with a .bak extension or something)
-- Move the downloaded `data00000000.win32.dat0` and `data00000000.win32.idx` files into this directory
+- Back up your existing `data00000000.win32.idx` file (rename it with a .bak extension or something)
+- Move the downloaded `data00000000.win32.dat1` and `data00000000.win32.idx` files into this directory
 
 ### :eyeglasses: `dqxclarity`
 
