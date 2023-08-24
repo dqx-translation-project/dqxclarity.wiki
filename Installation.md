@@ -30,8 +30,9 @@
 - Select the options you would like to enable
 - If you set up an API service (DeepL / Google Translate), click "API Service Settings", enable the appropriate service and enter the key you were given
 - Save settings
+- If you have "Update Translated Game Files" checked in the GUI, launch Clarity now.
 - Launch DQX and get to the main "Announcements" screen
-- Click "Launch DQXclarity"
+- Click "Launch DQXclarity" (if you are not using "Update Translated Game Files")
   - If you do not have `Python 3.11.3 32-bit` installed, `dqxclarity` will ask you if you want to install it. Click "yes" and it will install and set itself up
 - Leave the Powershell window that launches open (minimize it) and play!
 
