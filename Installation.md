@@ -64,7 +64,15 @@ Your antivirus is removing `dqxclarity` from your computer. I'd suggest [adding 
 
 > _ISSUE: When I launch `dqxclarity`, a window opens and immediately closes_
 
-There are so many reasons why this could occur, but first, take a look inside of your `dqxclarity` folder and look for a file called `console.log`. The error message should be listed in here. If you aren't sure what to do, please stop by the [Discord](https://discord.gg/dragonquestx), post your issue in the #clarity-questions channel (with the accompanying `console.log` file attached) and we'll be happy to take a look. 
+There are so many reasons why this could occur, but first, take a look inside of your `dqxclarity` folder and look for a folder called "logs". Inside of that is a file called `startup.log`. The error message should be listed in here.
+
+A few common issues:
+
+- There's a bug within `dqxclarity` where users that have their computer locale/region set to something non-English experience a crash when launching. This is due to Python being unable to evaluate the running processes on your computer to see if DQX is running. You can bypass this by disabling "Update Translated Game Files" and additionally starting `dqxclarity` *after* DQX has been open. You'll want to wait until you're on the "Important Notice" screen to launch `dqxclarity`.
+
+- A dependency couldn't be found. You can try deleting the `venv` folder in your `dqxclarity` folder and relaunching to see if it fixes your issue.
+
+If you aren't sure what to do, please stop by the [Discord](https://discord.gg/dragonquestx), post your issue in the #clarity-questions channel (with the accompanying `console.log` file attached) and we'll be happy to take a look. 
 
 > _ISSUE: When I launch `dqxclarity`, the game dialog is translated, but all of the menus are still in Japanese_
 
